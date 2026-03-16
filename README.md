@@ -3,6 +3,9 @@
 ## 🚀 Overview
 Peblo is an AI-driven backend system designed to transform static educational content (PDFs) into interactive, traceable, and adaptive learning experiences. This prototype handles the end-to-end pipeline from document ingestion to student performance feedback.
 
+## 📺 Demo Video
+Watch the system in action: **[Project Walkthrough (Google Drive)](https://drive.google.com/file/d/1NUzKmrktKFZ10a6xCRaIklcsAnI4dzPo/view?usp=sharing)**
+
 ## ✨ Key Features
 - **Intelligent Ingestion**: Uses `PyMuPDF` for high-fidelity text extraction.
 - **Traceable Chunking**: Content is broken into "Atomic Learning Units," ensuring every question maps directly to a source paragraph.
