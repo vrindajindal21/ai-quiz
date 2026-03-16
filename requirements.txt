@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
+pymupdf
+google-genai
+langchain-text-splitters
+python-dotenv
+aiofiles

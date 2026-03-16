@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+.env
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads and temporary files
+uploads/*
+!uploads/.gitkeep
+emergency.log
+generation_errors.log
+generation_error.log
+models_new.txt
+models_list.txt
+
+# OS
+.DS_Store
+Thumbs.db

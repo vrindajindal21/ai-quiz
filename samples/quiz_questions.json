@@ -1,0 +1,13 @@
+{
+  "question": "Which part of the plant is responsible for absorbing water and nutrients from the soil?",
+  "type": "MCQ",
+  "options": [
+    "Leaf",
+    "Root",
+    "Stem",
+    "Flower"
+  ],
+  "answer": "Root",
+  "difficulty": "easy",
+  "source_chunk_id": "SRC_015_CH_01"
+}
