@@ -1,7 +1,7 @@
-# AI-Powered Adaptive Quiz Engine (Peblo AI)
+# AI-Powered Adaptive Quiz Engine
 
 ## 🚀 Overview
-Peblo is an AI-driven backend system designed to transform static educational content (PDFs) into interactive, traceable, and adaptive learning experiences. This prototype handles the end-to-end pipeline from document ingestion to student performance feedback.
+ It is an AI-driven backend system designed to transform static educational content (PDFs) into interactive, traceable, and adaptive learning experiences. This prototype handles the end-to-end pipeline from document ingestion to student performance feedback.
 
 ## 📺 Demo Video
 Watch the system in action: **[Project Walkthrough (Google Drive)](https://drive.google.com/file/d/1NUzKmrktKFZ10a6xCRaIklcsAnI4dzPo/view?usp=sharing)**
@@ -15,7 +15,7 @@ Watch the system in action: **[Project Walkthrough (Google Drive)](https://drive
 
 ## 🛠️ Project Structure
 ```text
-peblo/
+peblo
 ├── app/                  # Main Application Logic
 │   ├── main.py           # FastAPI Endpoints
 │   ├── ingestion.py      # PDF & Text Processing
@@ -73,6 +73,4 @@ git branch -M main
 git remote add origin https://github.com/vrindajindal21/ai-quiz.git
 git push -u origin main
 ```
-
-**Submission for Peblo Backend Engineer Internship Challenge**
 *Built with focus on Traceability, Scalability, and AI Integration.*
